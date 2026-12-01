@@ -25,9 +25,9 @@ Prefill 一次处理整段 Prompt，受算力限制；Decode 每步只生成一�
 
 ## 📑 本章小节
 
-- [**7.1 混合 Batching 的问题**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/71-混合batching的问题/)：算术强度与屋脊点、DistServe 的干扰测量、成本模型、尾延迟、Chunked Prefill 的局限与资源耦合
-- [**7.2 解耦架构设计**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/72-解耦架构设计/)：DistServe 的 M/D/1 分析与放置算法、Splitwise 的机器池、TaiChi 的延迟转移、Microserving 的三个 API
-- [**7.3 KV Cache 传输与 Connector**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/73-kv-cache传输与connector/)：KV 数据量与带宽、逐层与串行、推送与拉取、vLLM KV Connector 接口、NixlConnector 与其他 Connector
-- [**7.4 Goodput 与 SLO 感知调度**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/74-goodput与slo感知调度/)：每卡 Goodput 定义、`vllm bench --goodput`、SLO 的设定、SLO 感知调度、Goodput 的测量流程
-- [**7.5 解耦架构的挑战与配比**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/75-解耦架构的挑战与配比/)：新增的系统问题、$x$P$y$D 配比公式、从单实例容量估算配比、动态调整与适用场景
-- [**7.6 vLLM Disaggregated Prefill 实战**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/76-vllm-disaggregated-prefill实战/)：环境与传输路径检查、1P1D 部署、双客户端干扰实验、Goodput 对比与配比推导
+- [**7.1 混合 Batching 的问题**](/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/71-混合batching的问题/)：算术强度与屋脊点、DistServe 的干扰测量、成本模型、尾延迟、Chunked Prefill 的局限与资源耦合
+- [**7.2 解耦架构设计**](/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/72-解耦架构设计/)：DistServe 的 M/D/1 分析与放置算法、Splitwise 的机器池、TaiChi 的延迟转移、Microserving 的三个 API
+- [**7.3 KV Cache 传输与 Connector**](/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/73-kv-cache传输与connector/)：KV 数据量与带宽、逐层与串行、推送与拉取、vLLM KV Connector 接口、NixlConnector 与其他 Connector
+- [**7.4 Goodput 与 SLO 感知调度**](/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/74-goodput与slo感知调度/)：每卡 Goodput 定义、`vllm bench --goodput`、SLO 的设定、SLO 感知调度、Goodput 的测量流程
+- [**7.5 解耦架构的挑战与配比**](/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/75-解耦架构的挑战与配比/)：新增的系统问题、$x$P$y$D 配比公式、从单实例容量估算配比、动态调整与适用场景
+- [**7.6 vLLM Disaggregated Prefill 实战**](/AIInfraGuide/inference/模块四-推理优化/第7章-pd解耦架构/76-vllm-disaggregated-prefill实战/)：环境与传输路径检查、1P1D 部署、双客户端干扰实验、Goodput 对比与配比推导

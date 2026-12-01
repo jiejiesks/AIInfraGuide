@@ -23,8 +23,8 @@ Decode 慢，是因为大模型每读一遍权重只写出一个 Token。投机�
 
 ## 📑 本章小节
 
-- [**5.1 投机解码核心原理：先猜一段，再让大模型验收**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/51-投机解码核心原理/)：Draft + Verify 流程、保分布证明、one-hot Draft、首个拒绝、KV 回退与两个计数器
-- [**5.2 Draft 模型与无模型方案：怎样便宜地猜得更准**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/52-draft模型与无模型方案/)：独立小模型与 PARD 并行草稿、Tokenizer 兼容、N-gram/Suffix，以及接受率、平均接受长度与候选覆盖的统一口径
-- [**5.3 Medusa、EAGLE 与 MTP：复用大模型信息生成更好的草稿**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/53-medusa与eagle/)：Medusa 多头、Tree Attention、EAGLE-1/2/3、DeepSeek-V3 MTP、DFlash 与 Block Verification
-- [**5.4 投机解码的收益边界：接受率高，为什么仍可能变慢**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/54-收益边界与限制/)：提交长度与轮耗时、投机长度的收益递减、Dynamic SD 与 Adaptive Verification、并发、量化与流式延迟
-- [**5.5 vLLM 投机解码实战：配置、接受率与性能一起测**](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/55-vllm投机解码实战/)：基线、N-gram、Draft、EAGLE-3 对照，逐请求接受指标与 Benchmark
+- [**5.1 投机解码核心原理：先猜一段，再让大模型验收**](/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/51-投机解码核心原理/)：Draft + Verify 流程、保分布证明、one-hot Draft、首个拒绝、KV 回退与两个计数器
+- [**5.2 Draft 模型与无模型方案：怎样便宜地猜得更准**](/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/52-draft模型与无模型方案/)：独立小模型与 PARD 并行草稿、Tokenizer 兼容、N-gram/Suffix，以及接受率、平均接受长度与候选覆盖的统一口径
+- [**5.3 Medusa、EAGLE 与 MTP：复用大模型信息生成更好的草稿**](/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/53-medusa与eagle/)：Medusa 多头、Tree Attention、EAGLE-1/2/3、DeepSeek-V3 MTP、DFlash 与 Block Verification
+- [**5.4 投机解码的收益边界：接受率高，为什么仍可能变慢**](/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/54-收益边界与限制/)：提交长度与轮耗时、投机长度的收益递减、Dynamic SD 与 Adaptive Verification、并发、量化与流式延迟
+- [**5.5 vLLM 投机解码实战：配置、接受率与性能一起测**](/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/55-vllm投机解码实战/)：基线、N-gram、Draft、EAGLE-3 对照，逐请求接受指标与 Benchmark

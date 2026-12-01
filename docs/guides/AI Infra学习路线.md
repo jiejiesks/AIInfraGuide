@@ -32,10 +32,10 @@ AI Infra 的本质是 **"用系统工程释放硬件算力"** 。我们可以将
 
 | 层级 | 名称 | 核心关注点 | 本站对应模块 |
 |------|------|-----------|-------------|
-| 第零层 | 前置知识 | 编程语言、数学基础、Transformer 架构、PyTorch、GPU 硬件、通信拓扑 | [模块一：前置知识](https://caomaolufei.github.io/AIInfraGuide/prerequisites/) |
-| 第一层 | CUDA 编程与算子优化 | GPU 架构、存储层次、Kernel 编写、FlashAttention、AI 编译器 | [模块二：CUDA 编程与算子优化](https://caomaolufei.github.io/AIInfraGuide/cuda/) |
-| 第二层 | 分布式训练 | 数据并行、ZeRO、3D 并行、上下文并行、MoE 并行、混合精度 | [模块三：分布式训练](https://caomaolufei.github.io/AIInfraGuide/distributed/) |
-| 第三层 | 推理与部署 | KV Cache、PagedAttention、量化、Speculative Decoding、PD 解耦、分布式推理 | [模块四：推理优化](https://caomaolufei.github.io/AIInfraGuide/inference/) |
+| 第零层 | 前置知识 | 编程语言、数学基础、Transformer 架构、PyTorch、GPU 硬件、通信拓扑 | [模块一：前置知识](/AIInfraGuide/prerequisites/) |
+| 第一层 | CUDA 编程与算子优化 | GPU 架构、存储层次、Kernel 编写、FlashAttention、AI 编译器 | [模块二：CUDA 编程与算子优化](/AIInfraGuide/cuda/) |
+| 第二层 | 分布式训练 | 数据并行、ZeRO、3D 并行、上下文并行、MoE 并行、混合精度 | [模块三：分布式训练](/AIInfraGuide/distributed/) |
+| 第三层 | 推理与部署 | KV Cache、PagedAttention、量化、Speculative Decoding、PD 解耦、分布式推理 | [模块四：推理优化](/AIInfraGuide/inference/) |
 
 所有的优化都是在 **"计算、通信、显存"** 这个不可能三角中做取舍：ZeRO 是用通信换显存；重计算（Activation Checkpointing）是用计算换显存；量化是用精度换显存和带宽。学习时始终问自己：**这个技术牺牲了什么，换取了什么？**
 
@@ -87,7 +87,7 @@ AI Infra 不是从零开始学的领域——它建立在编程能力、数学�
 
 ### 0.2 推荐资料
 
-**本站文章：** [编程语言基础](https://caomaolufei.github.io/AIInfraGuide/prerequisites/模块一-前置知识/第1章-编程语言基础/) · [数学基础](https://caomaolufei.github.io/AIInfraGuide/prerequisites/模块一-前置知识/第2章-数学基础/) · [Transformer 架构快速入门](https://caomaolufei.github.io/AIInfraGuide/prerequisites/模块一-前置知识/transformer/transformer架构快速入门/)（及 [第 3 章系列文章](https://caomaolufei.github.io/AIInfraGuide/prerequisites/模块一-前置知识/第3章-transformer架构详解/)） · [PyTorch 框架快速入门](https://caomaolufei.github.io/AIInfraGuide/prerequisites/模块一-前置知识/pyroch/pytorch框架入门/) · [GPU 基础知识](https://caomaolufei.github.io/AIInfraGuide/prerequisites/模块一-前置知识/gpu/gpu-basics/) · [集群通信网络与 NCCL](https://caomaolufei.github.io/AIInfraGuide/prerequisites/模块一-前置知识/communication/collective-communication-primer/)
+**本站文章：** [编程语言基础](/AIInfraGuide/prerequisites/模块一-前置知识/第1章-编程语言基础/) · [数学基础](/AIInfraGuide/prerequisites/模块一-前置知识/第2章-数学基础/) · [Transformer 架构快速入门](/AIInfraGuide/prerequisites/模块一-前置知识/transformer/transformer架构快速入门/)（及 [第 3 章系列文章](/AIInfraGuide/prerequisites/模块一-前置知识/第3章-transformer架构详解/)） · [PyTorch 框架快速入门](/AIInfraGuide/prerequisites/模块一-前置知识/pyroch/pytorch框架入门/) · [GPU 基础知识](/AIInfraGuide/prerequisites/模块一-前置知识/gpu/gpu-basics/) · [集群通信网络与 NCCL](/AIInfraGuide/prerequisites/模块一-前置知识/communication/collective-communication-primer/)
 
 | 类型 | 资料 | 说明 |
 |------|------|------|
@@ -160,7 +160,7 @@ AI Infra 不是从零开始学的领域——它建立在编程能力、数学�
 
 ### 1.2 推荐资料
 
-**本站文章：** [CUDA 编程快速入门指南](https://caomaolufei.github.io/AIInfraGuide/cuda/模块二-cuda编程与算子优化/cuda编程入门指南/) · [CUDA 编程入门（第 1 章）](https://caomaolufei.github.io/AIInfraGuide/cuda/模块二-cuda编程与算子优化/第1章-cuda编程入门/) · [CUDA 性能优化基础（第 2 章）](https://caomaolufei.github.io/AIInfraGuide/cuda/模块二-cuda编程与算子优化/第2章-cuda性能优化基础/) · [Reduce 算子优化](https://caomaolufei.github.io/AIInfraGuide/cuda/模块二-cuda编程与算子优化/31-cuda-reduce算子优化/) · [GEMM 算子性能优化](https://caomaolufei.github.io/AIInfraGuide/cuda/模块二-cuda编程与算子优化/41-cuda-gemm算子性能优化/) · [Softmax 朴素实现优化](https://caomaolufei.github.io/AIInfraGuide/cuda/模块二-cuda编程与算子优化/51-cuda-softmax朴素实现优化/) · [Online Softmax](https://caomaolufei.github.io/AIInfraGuide/cuda/模块二-cuda编程与算子优化/52-cuda-online-softmax实现/) · [FlashAttention V1](https://caomaolufei.github.io/AIInfraGuide/cuda/模块二-cuda编程与算子优化/61-flashattention-v1详解/) · [FlashAttention V2](https://caomaolufei.github.io/AIInfraGuide/cuda/模块二-cuda编程与算子优化/62-flashattention-v2详解/) · [Triton 编程模型](https://caomaolufei.github.io/AIInfraGuide/cuda/模块二-cuda编程与算子优化/71-triton编程框架/)
+**本站文章：** [CUDA 编程快速入门指南](/AIInfraGuide/cuda/模块二-cuda编程与算子优化/cuda编程入门指南/) · [CUDA 编程入门（第 1 章）](/AIInfraGuide/cuda/模块二-cuda编程与算子优化/第1章-cuda编程入门/) · [CUDA 性能优化基础（第 2 章）](/AIInfraGuide/cuda/模块二-cuda编程与算子优化/第2章-cuda性能优化基础/) · [Reduce 算子优化](/AIInfraGuide/cuda/模块二-cuda编程与算子优化/31-cuda-reduce算子优化/) · [GEMM 算子性能优化](/AIInfraGuide/cuda/模块二-cuda编程与算子优化/41-cuda-gemm算子性能优化/) · [Softmax 朴素实现优化](/AIInfraGuide/cuda/模块二-cuda编程与算子优化/51-cuda-softmax朴素实现优化/) · [Online Softmax](/AIInfraGuide/cuda/模块二-cuda编程与算子优化/52-cuda-online-softmax实现/) · [FlashAttention V1](/AIInfraGuide/cuda/模块二-cuda编程与算子优化/61-flashattention-v1详解/) · [FlashAttention V2](/AIInfraGuide/cuda/模块二-cuda编程与算子优化/62-flashattention-v2详解/) · [Triton 编程模型](/AIInfraGuide/cuda/模块二-cuda编程与算子优化/71-triton编程框架/)
 
 | 类型 | 资料 | 说明 |
 |------|------|------|
@@ -259,7 +259,7 @@ AI Infra 不是从零开始学的领域——它建立在编程能力、数学�
 
 ### 2.2 推荐资料
 
-**本站文章：** [分布式训练总论](https://caomaolufei.github.io/AIInfraGuide/distributed/模块三-分布式训练/11-分布式训练总论/) · [环境搭建与分布式启动](https://caomaolufei.github.io/AIInfraGuide/distributed/模块三-分布式训练/12-环境搭建与分布式启动/) · [集合通信原语详解](https://caomaolufei.github.io/AIInfraGuide/distributed/模块三-分布式训练/21-集合通信原语详解/) · [优化器与显存开销分析](https://caomaolufei.github.io/AIInfraGuide/distributed/模块三-分布式训练/31-优化器原理与显存开销分析/) · [数据并行详解](https://caomaolufei.github.io/AIInfraGuide/distributed/模块三-分布式训练/41-数据并行详解/) · [PyTorch 数据并行从原理到实战](https://caomaolufei.github.io/AIInfraGuide/distributed/模块三-分布式训练/42-pytorch-数据并行从原理到实战/)
+**本站文章：** [分布式训练总论](/AIInfraGuide/distributed/模块三-分布式训练/11-分布式训练总论/) · [环境搭建与分布式启动](/AIInfraGuide/distributed/模块三-分布式训练/12-环境搭建与分布式启动/) · [集合通信原语详解](/AIInfraGuide/distributed/模块三-分布式训练/21-集合通信原语详解/) · [优化器与显存开销分析](/AIInfraGuide/distributed/模块三-分布式训练/31-优化器原理与显存开销分析/) · [数据并行详解](/AIInfraGuide/distributed/模块三-分布式训练/41-数据并行详解/) · [PyTorch 数据并行从原理到实战](/AIInfraGuide/distributed/模块三-分布式训练/42-pytorch-数据并行从原理到实战/)
 
 | 类型 | 资料 | 说明 |
 |------|------|------|
@@ -300,7 +300,7 @@ AI Infra 不是从零开始学的领域——它建立在编程能力、数学�
 
 **推荐资料**
 
-**本站文章：** [LLM 推理基础](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第1章-llm推理基础/11-llm推理基础/) · [vLLM 快速入门](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第1章-llm推理基础/12-vllm快速入门/) · [从 Transformer 到 LLM 自回归生成](https://caomaolufei.github.io/AIInfraGuide/prerequisites/模块一-前置知识/transformer/38-从transformer到llm自回归生成深入理解/)
+**本站文章：** [LLM 推理基础](/AIInfraGuide/inference/模块四-推理优化/第1章-llm推理基础/11-llm推理基础/) · [vLLM 快速入门](/AIInfraGuide/inference/模块四-推理优化/第1章-llm推理基础/12-vllm快速入门/) · [从 Transformer 到 LLM 自回归生成](/AIInfraGuide/prerequisites/模块一-前置知识/transformer/38-从transformer到llm自回归生成深入理解/)
 
 | 类型 | 资料 | 说明 |
 |------|------|------|
@@ -334,7 +334,7 @@ AI Infra 不是从零开始学的领域——它建立在编程能力、数学�
 
 **推荐资料**
 
-**本站文章：** [PagedAttention](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第2章-推理引擎核心技术/21-pagedattention/) · [Continuous Batching](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第2章-推理引擎核心技术/22-continuous-batching/) · [Prefix Cache 与 RadixAttention](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第2章-推理引擎核心技术/23-prefix-cache-与-radixattention/) · [Chunked Prefill 与统一调度](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第2章-推理引擎核心技术/24-chunked-prefill-与统一调度/) · [Attention 后端与图优化](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第2章-推理引擎核心技术/25-attention-后端与图优化/) · [nano-vllm 源码解读（第 3 章）](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第3章-nano-vllm源码解读/第3章-nano-vllm源码解读/)
+**本站文章：** [PagedAttention](/AIInfraGuide/inference/模块四-推理优化/第2章-推理引擎核心技术/21-pagedattention/) · [Continuous Batching](/AIInfraGuide/inference/模块四-推理优化/第2章-推理引擎核心技术/22-continuous-batching/) · [Prefix Cache 与 RadixAttention](/AIInfraGuide/inference/模块四-推理优化/第2章-推理引擎核心技术/23-prefix-cache-与-radixattention/) · [Chunked Prefill 与统一调度](/AIInfraGuide/inference/模块四-推理优化/第2章-推理引擎核心技术/24-chunked-prefill-与统一调度/) · [Attention 后端与图优化](/AIInfraGuide/inference/模块四-推理优化/第2章-推理引擎核心技术/25-attention-后端与图优化/) · [nano-vllm 源码解读（第 3 章）](/AIInfraGuide/inference/模块四-推理优化/第3章-nano-vllm源码解读/第3章-nano-vllm源码解读/)
 
 | 类型 | 资料 | 说明 |
 |------|------|------|
@@ -378,7 +378,7 @@ AI Infra 不是从零开始学的领域——它建立在编程能力、数学�
 
 **推荐资料**
 
-**本站文章：** [量化基础](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第4章-量化/41-量化基础/) · [W8A8 与 SmoothQuant](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第4章-量化/42-w8a8与smoothquant/) · [Weight-only INT4](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第4章-量化/43-weight-only-int4/) · [KV Cache 量化](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第4章-量化/44-kv-cache量化/) · [FP8 与 NVFP4/MXFP4](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第4章-量化/45-fp8与nvfp4-mxfp4/) · [量化选型与 vLLM 实战](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第4章-量化/46-量化选型与vllm实战/)
+**本站文章：** [量化基础](/AIInfraGuide/inference/模块四-推理优化/第4章-量化/41-量化基础/) · [W8A8 与 SmoothQuant](/AIInfraGuide/inference/模块四-推理优化/第4章-量化/42-w8a8与smoothquant/) · [Weight-only INT4](/AIInfraGuide/inference/模块四-推理优化/第4章-量化/43-weight-only-int4/) · [KV Cache 量化](/AIInfraGuide/inference/模块四-推理优化/第4章-量化/44-kv-cache量化/) · [FP8 与 NVFP4/MXFP4](/AIInfraGuide/inference/模块四-推理优化/第4章-量化/45-fp8与nvfp4-mxfp4/) · [量化选型与 vLLM 实战](/AIInfraGuide/inference/模块四-推理优化/第4章-量化/46-量化选型与vllm实战/)
 
 | 类型 | 资料 | 说明 |
 |------|------|------|
@@ -412,7 +412,7 @@ AI Infra 不是从零开始学的领域——它建立在编程能力、数学�
 
 **推荐资料**
 
-**本站文章：** [投机解码核心原理](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/51-投机解码核心原理/) · [Draft 模型与无模型方案](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/52-draft模型与无模型方案/) · [Medusa、EAGLE 与 MTP](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/53-medusa与eagle/) · [收益边界与限制](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/54-收益边界与限制/) · [vLLM 投机解码实战](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/55-vllm投机解码实战/)
+**本站文章：** [投机解码核心原理](/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/51-投机解码核心原理/) · [Draft 模型与无模型方案](/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/52-draft模型与无模型方案/) · [Medusa、EAGLE 与 MTP](/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/53-medusa与eagle/) · [收益边界与限制](/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/54-收益边界与限制/) · [vLLM 投机解码实战](/AIInfraGuide/inference/模块四-推理优化/第5章-speculative-decoding/55-vllm投机解码实战/)
 
 | 类型 | 资料 | 说明 |
 |------|------|------|
@@ -503,7 +503,7 @@ Prefill/Decode 解耦是系统架构层面的优化，检验重点在于理解"�
 
 **推荐资料**
 
-**本站文章：** [端侧推理基础：从模型导出到异构硬件执行](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第9章-端侧推理/91-端侧推理基础/)
+**本站文章：** [端侧推理基础：从模型导出到异构硬件执行](/AIInfraGuide/inference/模块四-推理优化/第9章-端侧推理/91-端侧推理基础/)
 
 | 类型 | 资料 | 说明 |
 |------|------|------|
@@ -600,7 +600,7 @@ Decode 阶段每步只生成一个 token，矩阵退化成向量运算，是典�
    - ZeRO（DeepSpeed 核心）
    - FlashAttention（Memory-aware 算法）
    - vLLM（PagedAttention、KV Cache）
-2. 通读一个小型推理引擎（如 nano-vllm，见本站[源码解读](https://caomaolufei.github.io/AIInfraGuide/inference/模块四-推理优化/第3章-nano-vllm源码解读/第3章-nano-vllm源码解读/)），把调度、KV Cache 管理和模型执行串起来
+2. 通读一个小型推理引擎（如 nano-vllm，见本站[源码解读](/AIInfraGuide/inference/模块四-推理优化/第3章-nano-vllm源码解读/第3章-nano-vllm源码解读/)），把调度、KV Cache 管理和模型执行串起来
 3. 参与开源项目（vLLM、DeepSpeed、SGLang），贡献算子优化或功能模块
 4. 掌握量化、Speculative Decoding 等推理优化技术
 

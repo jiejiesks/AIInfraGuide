@@ -1,3 +1,4 @@
+import { loadEnv } from 'vite';
 import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
@@ -9,8 +10,10 @@ import rehypeKatex from 'rehype-katex';
 import rehypeTableWrap from './src/utils/rehype-table-wrap.mjs';
 import rehypeReferences from './src/utils/rehype-references.mjs';
 
+const { SITE_ORIGIN } = loadEnv(process.env.NODE_ENV || 'development', process.cwd(), 'SITE_ORIGIN');
+
 export default defineConfig({
-  site: 'https://caomaolufei.github.io',
+  site: SITE_ORIGIN || 'https://caomaolufei.github.io',
   base: '/AIInfraGuide',
   integrations: [tailwind(), sitemap()],
   experimental: {
